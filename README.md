@@ -7,7 +7,7 @@
 **Final-year Software Engineering student · MERN + Next.js + TypeScript · Shipping real products under real deadlines**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marwa-amjad/)
-[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marvaa.002@gmail.com)
+[![Email](https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marwa.engr@gmail.com)
 [![Live ERP Demo](https://img.shields.io/badge/Live_ERP_Demo-DC2626?style=for-the-badge&logo=vercel&logoColor=white)](https://erp-omnicore.vercel.app/)
 ![Open to work](https://img.shields.io/badge/Open_to_Work-Full--Stack_Developer-2ea44f?style=for-the-badge)
 
@@ -243,7 +243,7 @@ I'm actively looking for an **entry-level Full-Stack Developer** role where I ca
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marwa-amjad/)
-[![Email](https://img.shields.io/badge/marvaa.002@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marvaa.002@gmail.com)
+[![Email](https://img.shields.io/badge/marwa.engr@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marwa.engr@gmail.com)
 
 <br>
 
